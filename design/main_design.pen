@@ -1,0 +1,3262 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": -1123,
+      "y": 314,
+      "name": "Ikeja Premium Hospital Website",
+      "clip": true,
+      "width": 1440,
+      "fill": "$color-white",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "E6RDy",
+          "name": "Top Emergency Hotline Bar",
+          "width": "fill_container",
+          "height": 44,
+          "fill": "$color-navy",
+          "padding": [
+            10,
+            72
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "YKPUM",
+              "name": "Emergency hotline",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OSjEc",
+                  "fill": "$color-soft-teal",
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "padding": [
+                    6,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "zJnBC",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "siren",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-teal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X1CR7p",
+                      "fill": "$color-navy",
+                      "content": "24/7 Emergency",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "iZi4b",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "phone-call",
+                  "iconFontFamily": "lucide",
+                  "fill": "$color-teal"
+                },
+                {
+                  "type": "text",
+                  "id": "vDBET",
+                  "fill": "$color-white",
+                  "content": "Hotline: 0700 IKEJA CARE",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "buLSx",
+              "name": "Emergency details",
+              "gap": 18,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WdInO",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "EgFRu",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "map-pin",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-teal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J5VuDl",
+                      "fill": "#CBD5E1",
+                      "content": "Ikeja, Lagos",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BqS4V",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "fcG0g",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "clock-3",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-teal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j4xbdY",
+                      "fill": "#CBD5E1",
+                      "content": "ER, ICU and ambulance response",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "i7gPp",
+          "name": "Global Navigation Header",
+          "width": "fill_container",
+          "height": 84,
+          "fill": "$color-white",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$color-border"
+          },
+          "padding": [
+            20,
+            72
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "curlJ",
+              "name": "Hospital logo",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IaY4o",
+                  "name": "Logo mark",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$color-navy",
+                  "cornerRadius": 8,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 3,
+                      "id": "dJFaS",
+                      "x": 17,
+                      "y": 9,
+                      "fill": "$color-white",
+                      "width": 6,
+                      "height": 22
+                    },
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 3,
+                      "id": "oysR5",
+                      "x": 9,
+                      "y": 17,
+                      "fill": "$color-white",
+                      "width": 22,
+                      "height": 6
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "MihdS",
+                      "x": 28,
+                      "y": 28,
+                      "fill": "$color-teal",
+                      "width": 7,
+                      "height": 7
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rfVfz",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a1BJ9",
+                      "fill": "$color-navy",
+                      "content": "IkejaCare Hospital",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XCgrU",
+                      "fill": "$color-muted",
+                      "content": "Premium specialist care",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QDoqh",
+              "name": "Primary navigation",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u4Lp4",
+                  "fill": "$color-navy",
+                  "content": "Services",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "p99MP",
+                  "fill": "$color-navy",
+                  "content": "Doctors",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "F0dRn",
+                  "fill": "$color-navy",
+                  "content": "Emergency",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "D7s2c",
+                  "fill": "$color-navy",
+                  "content": "Clinics",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "wtaLv",
+                  "fill": "$color-navy",
+                  "content": "Contact",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IeMWp",
+              "name": "Header actions",
+              "gap": 14,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sNNy7",
+                  "fill": "$color-light-gray",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wXjfl",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "phone",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-navy"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WXgzM",
+                      "fill": "$color-navy",
+                      "content": "Call",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ago21",
+                  "fill": "$color-teal",
+                  "cornerRadius": 8,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#10B98133",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 18
+                  },
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "IWMPS",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "calendar-plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-white"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JrHOT",
+                      "fill": "$color-white",
+                      "content": "Book Appointment",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dsQB3",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 680,
+          "fill": "$color-white",
+          "gap": 56,
+          "padding": [
+            80,
+            72
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "shwpd",
+              "name": "Hero copy",
+              "width": 606,
+              "layout": "vertical",
+              "gap": 30,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Eu9Qi",
+                  "fill": "$color-light-gray",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "LtE4k",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "shield-check",
+                      "iconFontFamily": "lucide",
+                      "fill": "$color-teal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NWu0W",
+                      "fill": "$color-navy",
+                      "content": "Ikeja, Lagos · Consultant-led hospital care",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cHcYG",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vjNn9",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Premium emergency and specialist care in Ikeja",
+                      "lineHeight": 1.05,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 58,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FljGm",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Fast access to experienced Nigerian doctors, modern diagnostics, and calm private hospital care when every minute matters.",
+                      "lineHeight": 1.45,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jhyY4",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "spntA",
+                      "fill": "$color-teal",
+                      "cornerRadius": 8,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#10B9812E",
+                        "offset": {
+                          "x": 0,
+                          "y": 10
+                        },
+                        "blur": 24
+                      },
+                      "gap": 10,
+                      "padding": [
+                        15,
+                        22
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "E3J4t",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "calendar-check",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "H8DHLM",
+                          "fill": "$color-white",
+                          "content": "Book appointment",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UU9MX",
+                      "fill": "$color-white",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        15,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "z4GS2R",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "phone-call",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-navy"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fnkqk",
+                          "fill": "$color-navy",
+                          "content": "Call hotline",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ELmK6",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AX31k",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xlbab",
+                          "fill": "$color-navy",
+                          "content": "15 min",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B3gBm",
+                          "fill": "$color-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ER triage",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vDo2i",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hX9SB",
+                          "fill": "$color-navy",
+                          "content": "24/7",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F7tTv",
+                          "fill": "$color-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ICU support",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "knh5w",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g2uKF",
+                          "fill": "$color-navy",
+                          "content": "Same day",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CenrW",
+                          "fill": "$color-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Specialist clinics",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UViRP",
+              "name": "Healthy Patient Hero Photo",
+              "metadata": {
+                "type": "unsplash",
+                "username": "elianna_gill03",
+                "link": "https://unsplash.com/@elianna_gill03",
+                "author": "Elianna Gill"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": 520,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1698795635846-cd9049746761?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzkzNjQ2NDl8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 24,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#00000008",
+                  "offset": {
+                    "x": 0,
+                    "y": 4
+                  },
+                  "blur": 6
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#00000012",
+                  "offset": {
+                    "x": 0,
+                    "y": 16
+                  },
+                  "blur": 40
+                }
+              ],
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "YoY9U",
+                  "x": 0,
+                  "y": 0,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#0F172A00",
+                        "position": 0
+                      },
+                      {
+                        "color": "#0F172A66",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 520,
+                  "height": 520
+                },
+                {
+                  "type": "frame",
+                  "id": "tGETc",
+                  "x": 28,
+                  "y": 380,
+                  "width": 296,
+                  "fill": "#FFFFFFE6",
+                  "cornerRadius": 8,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0F172A24",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 28
+                  },
+                  "gap": 14,
+                  "padding": 18,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tHIr4",
+                      "width": 42,
+                      "height": 42,
+                      "fill": "$color-teal",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "oQEVM",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "heart-pulse",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-white"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f8HV2i",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "q0Sqv",
+                          "fill": "$color-navy",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Preventive care, close to home",
+                          "lineHeight": 1.2,
+                          "fontFamily": "$font-sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WDG9l",
+                          "fill": "$color-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Modern consultations in Ikeja",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "r58CDQ",
+          "name": "Our Services Section",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$color-light-gray",
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            52,
+            72
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "IiHUF",
+              "name": "Services content container",
+              "width": 1120,
+              "layout": "vertical",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MhneN",
+                  "name": "Services header",
+                  "width": 720,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EFtkI",
+                      "name": "Section eyebrow",
+                      "fill": "$color-soft-teal",
+                      "cornerRadius": 9999,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "mGZOh",
+                          "name": "Eyebrow dot",
+                          "fill": "$color-teal",
+                          "width": 8,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "vPDZQ",
+                          "name": "Eyebrow label",
+                          "fill": "#065F46",
+                          "content": "OUR SERVICES",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "URTng",
+                      "name": "Services headline",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Specialist care for every stage of your health",
+                      "lineHeight": 1.12,
+                      "textAlign": "center",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Zff7l",
+                      "name": "Services description",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 640,
+                      "content": "From everyday consultations to advanced diagnostics and surgical support, our Ikeja clinical teams coordinate care with calm precision.",
+                      "lineHeight": 1.5,
+                      "textAlign": "center",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K8xMwB",
+                  "name": "Services card grid",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JnrNl",
+                      "name": "Services row one",
+                      "width": "fill_container",
+                      "gap": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SXK1n",
+                          "name": "General Practice card",
+                          "width": "fill_container",
+                          "height": 190,
+                          "fill": "$color-white",
+                          "cornerRadius": "$radius-card",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000008",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000012",
+                              "offset": {
+                                "x": 0,
+                                "y": 16
+                              },
+                              "blur": 40
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 22,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "gobF1",
+                              "name": "General Practice icon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "$color-soft-teal",
+                              "cornerRadius": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "q5sP9",
+                                  "name": "General Practice icon glyph",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "stethoscope",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#047857"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "XlZGZ",
+                              "name": "General Practice title",
+                              "fill": "$color-navy",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "General Practice",
+                              "lineHeight": 1.2,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "i14ax",
+                              "name": "General Practice description",
+                              "fill": "$color-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Same-day consultations, wellness checks, chronic care reviews, and referrals led by experienced family physicians.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DaOix",
+                          "name": "Maternity & Pediatrics card",
+                          "width": "fill_container",
+                          "height": 190,
+                          "fill": "$color-white",
+                          "cornerRadius": "$radius-card",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000008",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000012",
+                              "offset": {
+                                "x": 0,
+                                "y": 16
+                              },
+                              "blur": 40
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 22,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "uzh5N",
+                              "name": "Maternity & Pediatrics icon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "$color-soft-teal",
+                              "cornerRadius": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "I4TGH",
+                                  "name": "Maternity & Pediatrics icon glyph",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "baby",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#047857"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "c8j4o",
+                              "name": "Maternity & Pediatrics title",
+                              "fill": "$color-navy",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Maternity & Pediatrics",
+                              "lineHeight": 1.2,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "k4IRkb",
+                              "name": "Maternity & Pediatrics description",
+                              "fill": "$color-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Antenatal care, safe delivery planning, immunisations, and child health support from birth through adolescence.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uaSyV",
+                          "name": "Surgery card",
+                          "width": "fill_container",
+                          "height": 190,
+                          "fill": "$color-white",
+                          "cornerRadius": "$radius-card",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000008",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000012",
+                              "offset": {
+                                "x": 0,
+                                "y": 16
+                              },
+                              "blur": 40
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 22,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "WDJ07",
+                              "name": "Surgery icon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "$color-soft-teal",
+                              "cornerRadius": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "v4PcFT",
+                                  "name": "Surgery icon glyph",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "scissors",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#047857"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Rp7xy",
+                              "name": "Surgery title",
+                              "fill": "$color-navy",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Surgery",
+                              "lineHeight": 1.2,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "FDpLu",
+                              "name": "Surgery description",
+                              "fill": "$color-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Planned and urgent procedures supported by modern theatres, careful pre-op review, and attentive recovery care.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oB04U",
+                      "name": "Services row two",
+                      "width": "fill_container",
+                      "gap": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "U8vZEx",
+                          "name": "Diagnostics & Lab card",
+                          "width": "fill_container",
+                          "height": 190,
+                          "fill": "$color-white",
+                          "cornerRadius": "$radius-card",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000008",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000012",
+                              "offset": {
+                                "x": 0,
+                                "y": 16
+                              },
+                              "blur": 40
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 22,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "v4Wd5y",
+                              "name": "Diagnostics & Lab icon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "$color-soft-teal",
+                              "cornerRadius": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "uRL4B",
+                                  "name": "Diagnostics & Lab icon glyph",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "microscope",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#047857"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "XPNBx",
+                              "name": "Diagnostics & Lab title",
+                              "fill": "$color-navy",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Diagnostics & Lab",
+                              "lineHeight": 1.2,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M4iM6",
+                              "name": "Diagnostics & Lab description",
+                              "fill": "$color-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Fast laboratory testing, imaging coordination, and clear reporting to help clinicians make informed decisions.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XpVkT",
+                          "name": "Pharmacy card",
+                          "width": "fill_container",
+                          "height": 190,
+                          "fill": "$color-white",
+                          "cornerRadius": "$radius-card",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000008",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#00000012",
+                              "offset": {
+                                "x": 0,
+                                "y": 16
+                              },
+                              "blur": 40
+                            }
+                          ],
+                          "layout": "vertical",
+                          "gap": 14,
+                          "padding": 22,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "FG55N",
+                              "name": "Pharmacy icon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "$color-soft-teal",
+                              "cornerRadius": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "wLCbj",
+                                  "name": "Pharmacy icon glyph",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "pill",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#047857"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "bytFM",
+                              "name": "Pharmacy title",
+                              "fill": "$color-navy",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Pharmacy",
+                              "lineHeight": 1.2,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GXXw5",
+                              "name": "Pharmacy description",
+                              "fill": "$color-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Reliable prescriptions, medication counselling, and discharge medicines managed by hospital pharmacists.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BcQ7W",
+          "name": "Meet Our Team Section",
+          "width": "fill_container",
+          "height": 744,
+          "fill": "$color-white",
+          "layout": "vertical",
+          "gap": 34,
+          "padding": 72,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "uHN2P",
+              "name": "Team Header",
+              "width": 780,
+              "layout": "vertical",
+              "gap": 14,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nIWXp",
+                  "name": "Credential Pill",
+                  "fill": "#ECFDF5",
+                  "cornerRadius": 9999,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "jIHDE",
+                      "name": "Live Dot",
+                      "fill": "$color-teal",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Fo6Pd",
+                      "fill": "#047857",
+                      "content": "Consultant-led care in Ikeja",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "bDmUW",
+                  "name": "Heading",
+                  "fill": "#1A1A1A",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Meet Our Team",
+                  "lineHeight": 1.08,
+                  "textAlign": "center",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "exHTD",
+                  "name": "Intro",
+                  "fill": "$color-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 680,
+                  "content": "Experienced Nigerian specialists combining clinical depth, calm communication, and premium hospital standards for families across Lagos.",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "psl6b",
+              "name": "Doctor Profile Cards",
+              "width": "fill_container",
+              "height": 382,
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vUbBa",
+                  "name": "Dr. Tunde Adebayo Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8EA"
+                  },
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A0A",
+                      "offset": {
+                        "x": 0,
+                        "y": 8
+                      },
+                      "blur": 18
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A12",
+                      "offset": {
+                        "x": 0,
+                        "y": 22
+                      },
+                      "blur": 46
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 11,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SeGkH",
+                      "name": "Dr. Tunde Adebayo Stock Photo",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "navymedicine",
+                        "link": "https://unsplash.com/@navymedicine",
+                        "author": "Navy Medicine"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 148,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&crop=faces&w=1080&h=584&q=80",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "COj8c",
+                      "name": "Specialty Badge",
+                      "fill": "#ECFDF5",
+                      "cornerRadius": 9999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#B7E4D2"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        7,
+                        11
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "VrftV",
+                          "fill": "#10B981",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "d7Zndp",
+                          "fill": "#0F172A",
+                          "content": "Consultant Cardiology",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Xx7Xu",
+                      "name": "Doctor Name",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dr. Tunde Adebayo",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "e9imS",
+                      "name": "Bio",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Leads preventive heart care and calm diagnostic reviews for busy Lagos families.",
+                      "lineHeight": 1.42,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "udsp2",
+                      "name": "Social Contact Row",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "lcU2l",
+                          "name": "LinkedIn",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "awFDj",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "linkedin",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Wh09n",
+                          "name": "Email",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E2E8F0"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "p3gLJN",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F172A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qPS9B",
+                          "name": "Phone",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "w5V6O",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dgxkH",
+                  "name": "Dr. Amara Okafor Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8EA"
+                  },
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A0A",
+                      "offset": {
+                        "x": 0,
+                        "y": 8
+                      },
+                      "blur": 18
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A12",
+                      "offset": {
+                        "x": 0,
+                        "y": 22
+                      },
+                      "blur": 46
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 11,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nMncm",
+                      "name": "Dr. Amara Okafor Stock Photo",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "fotospk",
+                        "link": "https://unsplash.com/@fotospk",
+                        "author": "Fotos"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 148,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1659353886868-753b0c5c5772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzkzNjQ3MzB8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rHgk7",
+                      "name": "Specialty Badge",
+                      "fill": "#EFF6FF",
+                      "cornerRadius": 9999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#BFDBFE"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        7,
+                        11
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "zKord",
+                          "fill": "#2563EB",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ffhbq",
+                          "fill": "#0F172A",
+                          "content": "Consultant Paediatrics",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "DFzWs",
+                      "name": "Doctor Name",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dr. Amara Okafor",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mLFCk",
+                      "name": "Bio",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Delivers child-friendly consultations, vaccination planning, and practical parent guidance.",
+                      "lineHeight": 1.42,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v4TfW",
+                      "name": "Social Contact Row",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YT1Su",
+                          "name": "LinkedIn",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "vjvPc",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "linkedin",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LsCfZ",
+                          "name": "Email",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E2E8F0"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "fhHA9",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F172A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BBKnk",
+                          "name": "Phone",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "O4E3t",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ouKLP",
+                  "name": "Dr. Chinedu Eze Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8EA"
+                  },
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A0A",
+                      "offset": {
+                        "x": 0,
+                        "y": 8
+                      },
+                      "blur": 18
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A12",
+                      "offset": {
+                        "x": 0,
+                        "y": 22
+                      },
+                      "blur": 46
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 11,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n0LMF",
+                      "name": "Dr. Chinedu Eze Stock Photo",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "ashkfor121",
+                        "link": "https://unsplash.com/@ashkfor121",
+                        "author": "Ashkan Forouzani"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 148,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzkzNjQ4MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ngKHl",
+                      "name": "Specialty Badge",
+                      "fill": "#EEF2FF",
+                      "cornerRadius": 9999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#C7D2FE"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        7,
+                        11
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "GXCqP",
+                          "fill": "#4F46E5",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "UhfB3",
+                          "fill": "#0F172A",
+                          "content": "Orthopaedic Surgery",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jn7cQ",
+                      "name": "Doctor Name",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dr. Chinedu Eze",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "A1fKY",
+                      "name": "Bio",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Guides sports injury treatment, joint care, surgical recovery, and rehabilitation plans.",
+                      "lineHeight": 1.42,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sManV",
+                      "name": "Social Contact Row",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PoOWY",
+                          "name": "LinkedIn",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "TCp7X",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "linkedin",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aspTH",
+                          "name": "Email",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E2E8F0"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "aUmo7",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F172A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WQc6z",
+                          "name": "Phone",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "u1uSym",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KWF3H",
+                  "name": "Dr. Zainab Bello Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDE8EA"
+                  },
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A0A",
+                      "offset": {
+                        "x": 0,
+                        "y": 8
+                      },
+                      "blur": 18
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0F172A12",
+                      "offset": {
+                        "x": 0,
+                        "y": 22
+                      },
+                      "blur": 46
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": 11,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QFomO",
+                      "name": "Dr. Zainab Bello Stock Photo",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "soybrenofotografia",
+                        "link": "https://unsplash.com/@soybrenofotografia",
+                        "author": "SoyBreno"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 148,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1683348757495-a479b9cebe75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzkzNjQ3MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 8,
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "naGWP",
+                      "name": "Specialty Badge",
+                      "fill": "#FDF2F8",
+                      "cornerRadius": 9999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FBCFE8"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        7,
+                        11
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "ntSX7",
+                          "fill": "#DB2777",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "pwIz2",
+                          "fill": "#0F172A",
+                          "content": "Women’s Health",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "YCnJt",
+                      "name": "Doctor Name",
+                      "fill": "$color-navy",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dr. Zainab Bello",
+                      "lineHeight": 1.15,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f8usb",
+                      "name": "Bio",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Offers discreet wellness checks, pregnancy support, and evidence-based referrals.",
+                      "lineHeight": 1.42,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oM7um",
+                      "name": "Social Contact Row",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "FSz7U",
+                          "name": "LinkedIn",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "yQegQ",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "linkedin",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YBnCH",
+                          "name": "Email",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#E2E8F0"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "HBAUg",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F172A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jDL7e",
+                          "name": "Phone",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 9999,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#B7E4D2"
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "sNrNp",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "weight": 500,
+                              "fill": "#0F766E"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z39Ql",
+              "name": "Team Trust Strip",
+              "width": 780,
+              "fill": "#FAFAFA",
+              "cornerRadius": 9999,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "gap": 12,
+              "padding": [
+                10,
+                18
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JsaMp",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "mxE5r",
+                      "fill": "$color-teal",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "sigk2",
+                      "fill": "#475569",
+                      "content": "Board-certified consultants",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kjANb",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "fRRJj",
+                      "fill": "$color-teal",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "qmkMK",
+                      "fill": "#475569",
+                      "content": "Warm bedside manner",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CVrZi",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "TZzk7",
+                      "fill": "$color-teal",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mxkze",
+                      "fill": "#475569",
+                      "content": "Premium diagnostic support",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "iVf0l",
+          "name": "Location and Contact Section",
+          "width": "fill_container",
+          "fill": "$color-navy",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            88,
+            72,
+            48,
+            72
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "vznd9",
+              "name": "Contact Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bzFsx",
+                  "fill": "$color-white",
+                  "textGrowth": "fixed-width",
+                  "width": 680,
+                  "content": "Book an Appointment",
+                  "lineHeight": 1.08,
+                  "textAlign": "center",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 40,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "kOGWE",
+                  "fill": "#CBD5E1",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "Choose a time. Our team will confirm by phone.",
+                  "lineHeight": 1.55,
+                  "textAlign": "center",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iKkYW",
+              "name": "Contact Form and Details",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tdE5t",
+                  "name": "Appointment Form Card",
+                  "width": "fill_container",
+                  "fill": "$color-white",
+                  "cornerRadius": 8,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000026",
+                    "offset": {
+                      "x": 0,
+                      "y": 20
+                    },
+                    "blur": 44
+                  },
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IVSMh",
+                      "fill": "$color-navy",
+                      "content": "Request a visit",
+                      "lineHeight": 1.2,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 24,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SNA4T",
+                      "fill": "$color-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A coordinator will call to confirm.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "$font-sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hTb1A",
+                      "name": "Form Row Name Email",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gZwpn",
+                          "name": "Field Full name",
+                          "width": "fill_container",
+                          "height": 54,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "I42Tg",
+                              "width": 17,
+                              "height": 17,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-muted"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Q5Dv0",
+                              "fill": "$color-muted",
+                              "content": "Full name",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TxXKm",
+                          "name": "Field Email",
+                          "width": "fill_container",
+                          "height": 54,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "aAphm",
+                              "width": 17,
+                              "height": 17,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-muted"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TYr2I",
+                              "fill": "$color-muted",
+                              "content": "Email",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lolN6",
+                      "name": "Form Row Phone Date",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CdcgM",
+                          "name": "Field Phone",
+                          "width": "fill_container",
+                          "height": 54,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "ejDRa",
+                              "width": 17,
+                              "height": 17,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-muted"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gU2fL",
+                              "fill": "$color-muted",
+                              "content": "Phone",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jwLu6",
+                          "name": "Field Preferred date",
+                          "width": "fill_container",
+                          "height": 54,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border"
+                          },
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "aI3BP",
+                              "width": 17,
+                              "height": 17,
+                              "iconFontName": "calendar-days",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-muted"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GiR3a",
+                              "fill": "$color-muted",
+                              "content": "Preferred date",
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iWMTQ",
+                      "name": "Field Message Optional",
+                      "width": "fill_container",
+                      "height": 96,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "meiRL",
+                          "fill": "$color-muted",
+                          "content": "Message",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CHBV6",
+                          "fill": "#94A3B8",
+                          "content": "Optional note",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DBdkh",
+                      "name": "Submit Button",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "$color-teal",
+                      "cornerRadius": 8,
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WhYSy",
+                          "fill": "$color-white",
+                          "content": "Send request",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "G1iVQG",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "arrow-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-white"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Lko3I",
+                  "name": "Contact Details Column",
+                  "width": 520,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "B5C1L6",
+                      "name": "Contact Detail MapPin",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF12",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FFFFFF24"
+                      },
+                      "gap": 16,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TUZqL",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#10B98126",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "achbv",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "map-pin",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-teal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L9kEE",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wo6fZ",
+                              "fill": "$color-white",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Isaac John Street, GRA, Ikeja, Lagos",
+                              "lineHeight": 1.3,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vGqLV",
+                              "fill": "#CBD5E1",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Easy access from Maryland, Allen Avenue, and the Lagos airport corridor.",
+                              "lineHeight": 1.45,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "utI1C",
+                      "name": "Contact Detail Phone",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF12",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FFFFFF24"
+                      },
+                      "gap": 16,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z6Aui",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#10B98126",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "YAcnh",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "phone",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-teal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z71ib",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lolru",
+                              "fill": "$color-white",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "+234 700 555 0123  |  Emergency: +234 800 911 0000",
+                              "lineHeight": 1.3,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p7C0g2",
+                              "fill": "#CBD5E1",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "24/7 emergency line and direct patient services desk.",
+                              "lineHeight": 1.45,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O4uH0o",
+                      "name": "Contact Detail Mail",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF12",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FFFFFF24"
+                      },
+                      "gap": 16,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "lrG3K",
+                          "width": 44,
+                          "height": 44,
+                          "fill": "#10B98126",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "J3RO3d",
+                              "width": 22,
+                              "height": 22,
+                              "iconFontName": "mail",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-teal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b7acPV",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UF3jC",
+                              "fill": "$color-white",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "care@ikejapremiumhospital.ng",
+                              "lineHeight": 1.3,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gbrrv",
+                              "fill": "#CBD5E1",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Appointment confirmations and follow-up enquiries.",
+                              "lineHeight": 1.45,
+                              "fontFamily": "$font-sans",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "p9yL6A",
+                      "name": "Minimal Ikeja Map Snippet",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 250,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FFFFFF33"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "xtazB",
+                          "x": 0,
+                          "y": 0,
+                          "fill": "#F8FAFC",
+                          "width": 520,
+                          "height": 250
+                        },
+                        {
+                          "type": "path",
+                          "id": "t5o67",
+                          "x": 28,
+                          "y": 58,
+                          "geometry": "M0 70c120-50 220 45 470-25",
+                          "viewBox": [
+                            0,
+                            0,
+                            470,
+                            130
+                          ],
+                          "width": 470,
+                          "height": 130,
+                          "stroke": {
+                            "thickness": 14,
+                            "cap": "round",
+                            "fill": "#CBD5E1"
+                          }
+                        },
+                        {
+                          "type": "path",
+                          "id": "c7Iud",
+                          "x": 42,
+                          "y": 34,
+                          "geometry": "M30 0c50 85 150 90 180 170m-210-25c120-40 240-25 430-73",
+                          "viewBox": [
+                            0,
+                            0,
+                            430,
+                            170
+                          ],
+                          "width": 430,
+                          "height": 170,
+                          "stroke": {
+                            "thickness": 6,
+                            "cap": "round",
+                            "fill": "#E2E8F0"
+                          }
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "dWUmh",
+                          "x": 230,
+                          "y": 92,
+                          "fill": "#10B98133",
+                          "width": 54,
+                          "height": 54
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "HpPG5",
+                          "x": 245,
+                          "y": 107,
+                          "fill": "$color-teal",
+                          "width": 24,
+                          "height": 24
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yJi0c",
+                          "x": 24,
+                          "y": 176,
+                          "width": 220,
+                          "height": 50,
+                          "fill": "$color-white",
+                          "cornerRadius": 8,
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#0F172A1A",
+                            "offset": {
+                              "x": 0,
+                              "y": 8
+                            },
+                            "blur": 20
+                          },
+                          "layout": "vertical",
+                          "gap": 2,
+                          "padding": [
+                            8,
+                            12
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "eFuLU",
+                          "x": 36,
+                          "y": 184,
+                          "fill": "$color-navy",
+                          "content": "Ikeja GRA",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 14,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zgWJA",
+                          "x": 36,
+                          "y": 204,
+                          "fill": "$color-muted",
+                          "content": "Isaac John Street",
+                          "fontFamily": "$font-sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "P92Bxf",
+              "name": "Footer Bar",
+              "width": "fill_container",
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "#FFFFFF1F"
+              },
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mup1z",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "X9ugS",
+                      "width": 30,
+                      "height": 30,
+                      "fill": "$color-teal",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "GtB1A",
+                      "fill": "$color-white",
+                      "content": "Ikeja Premium Hospital",
+                      "fontFamily": "$font-sans",
+                      "fontSize": 15,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "ZQwE9",
+                  "fill": "#94A3B8",
+                  "content": "© 2026 Ikeja Premium Hospital. Patient-first care in Lagos.",
+                  "fontFamily": "$font-sans",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "color-border": {
+      "type": "color",
+      "value": "#E2E8F0"
+    },
+    "color-light-gray": {
+      "type": "color",
+      "value": "#F8FAFC"
+    },
+    "color-muted": {
+      "type": "color",
+      "value": "#64748B"
+    },
+    "color-navy": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "color-soft-teal": {
+      "type": "color",
+      "value": "#D1FAE5"
+    },
+    "color-teal": {
+      "type": "color",
+      "value": "#10B981"
+    },
+    "color-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "font-sans": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "radius-card": {
+      "type": "number",
+      "value": 8
+    },
+    "space-page": {
+      "type": "number",
+      "value": 72
+    }
+  }
+}
